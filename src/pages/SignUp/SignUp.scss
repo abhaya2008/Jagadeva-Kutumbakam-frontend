@@ -1,0 +1,298 @@
+@import "@src/styles/StyleVariables.scss";
+
+.main-parent-container {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  background-color: $color-background;
+  border-radius: 12px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+
+  .css-si86to-MuiSelect-select-MuiInputBase-input-MuiOutlinedInput-input {
+    padding-right: 180px !important;
+  }
+
+  .css-18seuro-MuiFormHelperText-root.Mui-error {
+    margin-top: 0;
+    position: relative;
+  }
+
+  img {
+    position: absolute;
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+  }
+
+  .content-container {
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    margin: 10px;
+    width: 50%;
+
+    .signup-box {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 20px;
+
+      .box-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 16px;
+        align-self: center;
+
+        .signUp-text {
+          font-size: 32px;
+          font-weight: 600;
+          line-height: 48px;
+          text-align: left;
+          text-underline-position: from-font;
+          text-decoration-skip-ink: none;
+          text-align: center;
+          margin-top: 10px;
+        }
+
+        .highlight {
+          color: $primary-color;
+          font-weight: bold;
+        }
+      }
+
+      .form {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 15px;
+
+        .label-required {
+          color: $required-color;
+        }
+
+        .form-fields {
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          gap: 24px;
+
+          .section {
+            display: flex;
+            gap: 20px;
+            padding-bottom: 2px;
+          }
+
+          .input {
+            flex: 1;
+            width: 100%;
+          }
+
+          .mobileNumber-field {
+            position: relative;
+            padding-bottom: 4px;
+
+            .MuiIconButton-root {
+              position: absolute;
+              right: 8px;
+              top: 50%;
+              transform: translateY(-50%);
+            }
+          }
+
+          .photo-upload-container {
+            margin-bottom: 10px;
+            position: relative;
+
+            .photo-upload-label {
+              font-size: 14px;
+              font-weight: 500;
+              margin-bottom: 8px;
+              margin-top: 5px;
+              color: #333;
+              position: absolute;
+            }
+
+            .photo-upload-actions {
+              display: flex;
+              align-items: center;
+              gap: 12px;
+
+              .upload-btn {
+                min-width: 150px;
+                background-color: $sign-up-bg;
+                color: white;
+                text-transform: none;
+                font-weight: 500;
+                transition: background-color 0.3s ease;
+
+                &:hover {
+                  background-color: $pastel-orange;
+                }
+              }
+
+              .photo-name {
+                font-size: 14px;
+                color: #555;
+              }
+
+              .change-btn {
+                color: #d32f2f;
+                font-size: 14px;
+                font-weight: 500;
+                text-transform: none;
+                transition: background-color 0.3s ease;
+
+                &:hover {
+                  background-color: rgba(211, 47, 47, 0.1);
+                }
+              }
+            }
+          }
+
+          .uploadfiles {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+
+            .unique-job-post-file-upload-section {
+              width: 47%;
+
+              .unique-job-post-attach-file-button {
+                display: flex;
+                align-items: center;
+                justify-content: start;
+                width: 100%;
+                height: 45px;
+                color: $primary-color;
+                border: 1px solid $primary-color;
+                border-radius: 8px;
+                font-size: 14px;
+                font-weight: bold;
+                cursor: pointer;
+                transition: background-color 0.3s ease;
+                padding-right: 5px;
+
+                .unique-job-post-button-icon {
+                  margin-right: 5px;
+                }
+              }
+
+              .file-uploaded-label {
+                color: green !important;
+                font-weight: bold;
+              }
+
+              .unique-job-post-uploaded-file {
+                font-size: 12px;
+                padding: 5px 0px;
+              }
+
+              .unique-job-post-file-size-text {
+                margin-top: 5px;
+                font-size: 12px;
+                color: $radio-description-color;
+              }
+            }
+          }
+        }
+
+        .terms {
+          display: flex;
+          align-items: center;
+          justify-content: flex-start;
+          font-size: 12px;
+          margin-bottom: 12px;
+          font-weight: 400;
+          line-height: 18px;
+          white-space: nowrap;
+          text-align: left;
+          text-underline-position: from-font;
+          text-decoration-skip-ink: none;
+
+          a {
+            color: $primary-color;
+            text-decoration: none;
+            font-weight: 500;
+
+            &:hover {
+              text-decoration: underline;
+            }
+          }
+        }
+
+        .view-details-button {
+          font-size: 14px;
+          align-items: center;
+        }
+
+        .signup-button {
+          color: $color-background;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          font-weight: bold;
+          margin-bottom: 10px;
+          width: 100%;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .main-parent-container {
+    .content-container {
+      width: 100vh;
+      margin: 0;
+      border-radius: 0;
+      box-shadow: none;
+
+      .signup-box {
+        padding: 0px;
+
+        .signUp-text {
+          font-size: 28px;
+          line-height: 36px;
+        }
+
+
+        .form {
+          padding: 10px;
+
+          .form-fields {
+            gap: 16px;
+
+            .section {
+              flex-direction: column;
+              gap: 16px;
+            }
+
+            .photo-upload-actions {
+              flex-direction: column;
+              align-items: center;
+              gap: 8px;
+            }
+
+            .uploadfiles {
+              gap: 16px;
+
+              .unique-job-post-file-upload-section {
+                width: 100%;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

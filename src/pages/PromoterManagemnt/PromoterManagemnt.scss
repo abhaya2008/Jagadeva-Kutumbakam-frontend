@@ -1,0 +1,167 @@
+@import "@src/styles/StyleVariables.scss";
+
+$font-family: "Poppins", sans-serif;
+
+.main-promoter-container {
+  height: calc(100vh - 120px);
+  position: absolute;
+  top: 100px;
+  width: 95%;
+  overflow: hidden;
+  padding: 0px 30px 20px;
+  z-index: -15;
+  .no-result-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 14%;    
+
+  }
+  .user-name {
+    cursor: pointer;
+    color: $link-text;
+    &:hover {
+      color: $link-on-hover;
+    }
+  }
+  .tabs {
+    height: 40px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid $light-orange;
+    border-radius: 8px;
+    background: $secondary-color;
+    padding: 0 10px;
+    position: relative;
+
+    .MuiMenuItem-root {
+      &:hover {
+        background-color: $light-orange !important;
+        color: $color-background !important;
+      }
+
+      &.Mui-selected {
+        background-color: transparent !important;
+        color: inherit !important;
+      }
+
+      &.Mui-selected:hover {
+        background-color: $light-orange !important;
+        color: $color-background !important;
+      }
+    }
+
+    .tab {
+      padding: 5px;
+      font-family: $font-family;
+      font-weight: 600;
+      font-size: 14px;
+      line-height: 21px;
+      letter-spacing: 0%;
+      color: $bright-orange-v1;
+      cursor: pointer;
+      background: transparent;
+      border: none;
+
+      &:focus {
+        outline: none;
+      }
+    }
+
+    .family-dropdown {
+      font-family: $font-family;
+      font-weight: 600;
+      font-size: 14px;
+      line-height: 21px;
+      letter-spacing: 0%;
+      color: $bright-orange-v1;
+      background: $secondary-color;
+      border: none;
+      cursor: pointer;
+      padding: 5px 8px;
+      display: flex;
+      &:focus {
+        outline: none;
+      }
+    }
+    .active-tab {
+      border-bottom: 3px solid $burnt-orange;
+    }
+
+    .export-option {
+      position: absolute;
+      right: 1%;
+      margin-bottom: 2.7%;
+      width: 32%;
+    }
+  }
+}
+.button-action {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+
+  .approved-button {
+    width: 68px;
+    height: 24px;
+    border-radius: 8px;
+    background: $approve-button-color;
+    padding: 3px 8px;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 0%;
+    color: $secondary-color;
+    border: none;
+    cursor: pointer;
+  }
+
+  .deny-button {
+    width: 68px;
+    height: 24px;
+    border-radius: 8px;
+    background: $reject-button-color;
+    padding: 3px 8px;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 0%;
+    color: $secondary-color;
+    border: none;
+    cursor: pointer;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-promoter-container {
+    top: 110px;
+    width: 92%;
+    padding: 10px;
+    .tabs {
+      overflow-x: auto;
+      border: none;
+      overflow-y: hidden;
+      white-space: nowrap;
+      flex-wrap: nowrap;
+      -webkit-overflow-scrolling: touch;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+
+      .tab,
+      .family-dropdown {
+        flex: 0 0 auto; 
+        white-space: nowrap;
+      }
+
+      .export-option {
+        position: static;
+        margin-left: auto;
+        width: auto;
+        flex-shrink: 0;
+        margin-top: 6px;
+      }
+    }
+  }
+}

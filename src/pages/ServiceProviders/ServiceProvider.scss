@@ -1,0 +1,169 @@
+@import "@src/styles/StyleVariables.scss";
+
+.main-service-container {
+  height: calc(100vh - 120px);
+  z-index: -15;
+  position: absolute;
+  top: 100px;
+  width: 95%;
+  overflow: hidden;
+  padding: 0px 30px 20px;
+  .no-result-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 14%;    
+  }
+  .tabs {
+    height: 40px;
+    align-items: center;
+    border-radius: 8px;
+    background: $secondary-color;
+    display: flex;
+    gap: 20px;
+
+    .tab {
+      padding: 5px;
+      font-weight: 600;
+      font-size: 14px;
+      line-height: 21px;
+      letter-spacing: 0%;
+      color: $bright-orange-v1;
+      cursor: pointer;
+    }
+
+    .export-option {
+      position: absolute;
+      right: 3%;
+    }
+    .active-tab {
+      border-bottom: 3px solid $burnt-orange;
+    }
+  }
+
+  .user-name {
+    cursor: pointer;
+    color: $link-text;
+    &:hover {
+      color: $link-on-hover;
+    }
+  }
+  .button-action {
+    display: flex;
+    gap: 16px;
+
+    .approved-button {
+      width: 68px;
+      height: 24px;
+      border-radius: 8px;
+      background: $approve-button-color;
+      padding: 3px 8px;
+      font-weight: 400;
+      font-size: 12px;
+      line-height: 18px;
+      letter-spacing: 0%;
+      color: $secondary-color;
+      border: none;
+      cursor: pointer;
+    }
+
+    .deny-button {
+      width: 68px;
+      height: 24px;
+      border-radius: 8px;
+      background: $reject-button-color;
+      padding: 3px 8px;
+      font-weight: 400;
+      font-size: 12px;
+      line-height: 18px;
+      letter-spacing: 0%;
+      color: $secondary-color;
+      border: none;
+      cursor: pointer;
+    }
+  }
+  .heading-content {
+    height: 40px;
+    align-items: center;
+    border: 1px solid $Soft-tangerine;
+    border-radius: 8px;
+    background: $secondary-color;
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+
+    p {
+      padding: 5px;
+      font-family: Poppins;
+      font-weight: 600;
+      font-size: 14px;
+      line-height: 21px;
+      letter-spacing: 0%;
+      color: $bright-orange-v1;
+    }
+
+    .add-service-provider {
+      height: 24px;
+      width: 137px;
+      margin: 8px;
+      border: 1px solid $light-orange;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      justify-content: space-evenly;
+      cursor: pointer;
+
+      span {
+        font-weight: 600;
+        font-size: 12px;
+        line-height: 20px;
+        letter-spacing: 0%;
+        color: $bright-orange;
+      }
+    }
+  }
+  .service-name {
+    color: $link-text;
+    cursor: pointer;
+    &:hover {
+      color: $link-on-hover;
+    }
+  }
+}
+@media (max-width: 768px) {
+  .main-service-container {
+    top: 110px;
+    width: 96%;
+    padding: 10px;
+    .tabs {
+      overflow-x: auto;
+      border: none;
+      overflow-y: hidden;
+      white-space: nowrap;
+      flex-wrap: nowrap;
+      -webkit-overflow-scrolling: touch;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+      .tab,
+      .family-dropdown {
+        flex: 0 0 auto;
+        white-space: nowrap;
+      }
+    }
+    .heading-content {
+      border: none;
+      @media (max-width: 768px) {
+        display: flex;
+        justify-content: space-between;
+        gap: 40px;
+      }
+      .tabs {
+        @media (max-width: 768px) {
+          min-width: 100px;
+        }
+      }
+    }
+  }
+}

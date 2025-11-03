@@ -1,0 +1,81 @@
+@import "@src/styles/StyleVariables.scss";
+
+.custom-modal-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+
+  @media (max-width: 430px) {
+    height: auto;
+    position: absolute;
+    bottom: 0;
+    min-width: 100%;
+  }
+}
+
+.custom-modal-content {
+  background: $modal-content-bg;
+  border-radius: 8px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0px 4px 10px $shadow-color;
+
+  @media (min-width: 765px) {
+    min-width: 30%;
+  }
+  @media (max-width: 430px) {
+    position: absolute;
+    width: 100vw;
+    padding: 0px;
+    left: 0;
+    bottom: 0;
+    border-radius: 8px 8px 0px 0px;
+  }
+}
+.title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  text-align: center;
+  padding: 0px 10px;
+}
+
+.custom-modal-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: $color-black;
+  font-weight: bold;
+  text-align: left;
+  margin-bottom: 0;
+}
+.remark {
+  display: flex;
+  align-items: end;
+  margin-left: 10px;
+  margin-bottom: 8px;
+}
+
+.custom-modal-body {
+  margin-top: 15px;
+  color: $grey-text;
+  .asterik {
+    color: $required-color;
+  }
+}
+
+.custom-modal-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 20px;
+  @media (max-width: 430px) {
+    padding-bottom: 20px;
+  }
+}

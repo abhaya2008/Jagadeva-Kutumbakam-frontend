@@ -1,0 +1,115 @@
+@import "@src/styles/StyleVariables.scss";
+
+.main-reset-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-image: url("@src/assets/jpg/image.png");
+
+  .reset-success-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid $color-black;
+    width: 90%;
+    min-height: 300px;
+    border-radius: 8px;
+    padding: 20px;
+    background: $modal-content-bg;
+    box-shadow: 0 4px 12px $shadow-color;
+
+    @media (min-width: 320px) and (max-width: 375px) {
+      min-height: 210px !important;
+    }
+
+    @media (max-width: 375px) and (orientation: landscape) {
+      min-height: 200px !important;
+    }
+
+    @media (max-width: 430px) {
+      min-height: 300px;
+      width: 70%;
+    }
+
+    @media (min-width: 600px) {
+      width: 85%;
+      min-height: 400px;
+    }
+
+    @media (min-width: 1024px) {
+      width: 50%;
+      min-height: 420px;
+    }
+
+    .reset-success-title {
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 1.4;
+      width: 100%;
+      text-align: center;
+      margin-bottom: 16px;
+
+      @media (max-width: 430px) {
+        font-size: 24px;
+      }
+    }
+
+    .reset-success-message {
+      color: $color-gray;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 1.6;
+      letter-spacing: 0.5px;
+      text-align: center;
+      .message-email {
+        font-weight: 700;
+      }
+    }
+
+    .reset-success-form {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      .reset-success-success {
+        color: $primary-color;
+      }
+    }
+
+    .reset-success-note {
+      color: $color-gray;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 24px;
+      text-align: center;
+    }
+
+    .reset-success-actions {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 16px;
+      gap: 13px;
+      flex-wrap: wrap;
+    }
+
+    .reset-success-back-button {
+      border-color: $primary-color-hover;
+      color: $primary-color-hover;
+      font-family: Poppins, sans-serif;
+      font-weight: 500;
+
+      &:hover {
+        background-color: $color-background;
+      }
+    }
+
+    .reset-success-submit-button {
+      background-color: $forest-green;
+      color: $color-background;
+      font-family: Poppins, sans-serif;
+      font-weight: 500;
+    }
+  }
+}

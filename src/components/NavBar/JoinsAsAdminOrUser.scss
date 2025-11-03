@@ -1,0 +1,175 @@
+@import "@src/styles/StyleVariables.scss";
+$font-family: "Poppins", sans-serif;
+
+.card-container {
+  width: 90%;
+  max-width: 436px;
+  height: auto;
+  min-height: 282px;
+  opacity: 1;
+  margin: auto;
+  border-radius: 16px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: $secondary-color;
+  z-index: 4;
+  padding: 20px 0;
+
+  .cancel-button {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    margin-left: auto;
+    margin-right: 20px;
+    margin-top: 10px;
+    width: auto; 
+    cursor: pointer;
+  }
+
+  .rounded-icon {
+    height: 26px;
+    width: 26px;
+    padding: 3px;
+    color: $color-black;
+    background-color: $color-light-blue;
+    border-radius: 50%;
+  }
+
+  .heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    font-size: 14px;
+    padding: 10px;
+
+    .horizontal-line {
+      display: inline-block;
+      width: 32px;
+      border-top: 2px solid $bright-orange;
+      margin: 0 10px;
+    }
+  }
+
+  .card-main-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    justify-content: center;
+    gap: 14px;
+    cursor: pointer;
+
+    .card-container-logo {
+      width: 90%;
+      max-width: 160px;
+      height: auto;
+      border-radius: 10.34px;
+      gap: 6px;
+      box-shadow: $box-shadow;
+
+      .header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 10px;
+        gap: 10px;
+
+        p {
+          font-family: $font-family;
+          font-size: 18px;
+          font-weight: 600;
+          line-height: 27px;
+          text-align: right;
+          color: $bright-orange;
+        }
+      }
+
+      .description {
+        font-family: $font-family;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 21px;
+        text-align: left;
+        text-underline-position: from-font;
+        text-decoration-skip-ink: none;
+        color: $color-gray;
+        padding: 0 10px;
+      }
+    }
+  }
+
+  .already-have-an-account {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    font-family: $font-family;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 18px;
+    text-align: center;
+    padding: 5px;
+    margin-top: 15px;
+    gap: 5px;
+
+    .login {
+      color: $bright-orange;
+      cursor: pointer;
+    }
+  }
+}
+
+@media (min-width: 768px) {
+  .card-container {
+    width: 80%;
+    max-width: 436px;
+    
+    .card-main-container {
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      
+      .card-container-logo {
+        width: 160px;
+      }
+    }
+    
+    .already-have-an-account {
+      text-align: right;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .card-container {
+    width: 95%;
+    padding: 10px 0;
+    
+    .heading {
+      font-size: 12px;
+    }
+    
+    .card-main-container {
+      gap: 10px;
+      
+      .card-container-logo {
+        .header p {
+          font-size: 16px;
+          line-height: 24px;
+        }
+        
+        .description {
+          font-size: 12px;
+          line-height: 18px;
+        }
+      }
+    }
+    
+    .already-have-an-account {
+      font-size: 12px;
+    }
+  }
+}

@@ -1,0 +1,162 @@
+@import "@src/styles/StyleVariables.scss";
+$font-family: "Poppins", sans-serif;
+$primary-color: #258c05;
+$secondary-color: #ffffff;
+$bg-secondary: #e0e0e0;
+$black: #000000;
+$error-color: #e42525;
+$text-color: #333;
+$border-color: hwb(39 15% 11% / 0.596);
+$border-dark: #1eac60;
+
+.table-wrapper {
+  width: 100%;
+  max-width: 100%;
+  border-radius: 8px;
+  background: $secondary-color;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: $secondary-color;
+
+    thead {
+      display: table;
+      width: 100%;
+      table-layout: fixed;
+
+      th {
+        position: static;
+        top: 0;
+        background: rgba(250, 221, 207, 1);
+        color: $black;
+        font-weight: 600;
+        padding: 10px;
+        text-align: center;
+        font-size: 14px;
+        text-transform: uppercase;
+        border-bottom: 1px solid $border-color;
+        z-index: 1;
+      }
+    }
+
+    tbody {
+      display: block;
+      max-height: 370px;
+      overflow-y: auto;
+      width: 100%;
+
+      tr {
+        display: table;
+        width: 100%;
+        table-layout: fixed;
+
+        td {
+          padding: 10px;
+          border-bottom: 1px solid $border-color;
+          text-align: center;
+          font-size: 13px;
+
+          .no-data {
+            text-align: center;
+          }
+
+          a {
+            text-decoration: none;
+          }
+        }
+      }
+    }
+  }
+
+}
+
+.mobile-cards-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  overflow-y: auto;
+  max-height: 90vh;
+  padding: 0.5rem;
+  -webkit-overflow-scrolling:touch;
+  &::-webkit-scrollbar{
+    width: 6px;
+  }
+
+  &::-webkit-scrollbar-thumb{
+    background-color: rgba(0, 0, 0, 2);
+    border-radius: 3px;
+  }
+}
+
+.mobile-card {
+  background: $secondary-color;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid $border-color;
+}
+
+.card-field {
+  display: flex;
+  flex-direction: column;
+  bottom: 5px;
+  position: relative;
+}
+
+.card-label {
+  font-size: 10px;
+  color:$text-color;
+  margin-bottom: 2px;
+}
+
+.card-value {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.card-actions button {
+  flex: 1;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+}
+
+.card-actions .approve-btn {
+  background-color:$bg-secondary;
+  color:$secondary-color;
+}
+
+.card-actions .deny-btn {
+  background-color:$bg-secondary;
+  color:$secondary-color;
+}
+@media (max-width: 768px) {
+  .table-wrapper {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 8px;
+    background: $secondary-color;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    box-shadow:none;
+    overflow: hidden;
+  }
+}

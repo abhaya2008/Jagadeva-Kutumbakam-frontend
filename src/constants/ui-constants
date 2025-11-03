@@ -1,0 +1,584 @@
+export const AUTH_CONSTANT = {
+  ACCESS_TOKEN: "accessToken",
+  REFRESH_TOKEN: "refreshToken",
+  DECODED_TOKEN: "decodedToken",
+  SIGNUP_SUCCESS: "signUpSuccess",
+  USER_DETAILS: "baseUserDetails",
+  TOKEN: "token",
+  EMAIL: "email",  
+  MOBILE_NUMBER: "mobileNumber", 
+  STRING: "string",
+  DEBOUNCE_DELAY: 300,
+  PAGE_SIZE: 12,
+  PROFILE_UPDATED: "profileUpdated",
+  DELETE_REQUESTED: "DELETE_REQUESTED",
+  APPROVED: "APPROVED",
+  PENDING: "PENDING",
+  ADMIN_ROLE: "ADMIN",
+  PROMOTER_ROLE: "PROMOTER",
+  SERVICE_PROVIDER_ROLE: "SERVICE_PROVIDER_ROLE",
+  USER_ROLE: "USER",
+  FORGOT_PASSWORD_EMAIL: "Forgot-password-email",
+  NO_USERS_FOUND: "No Users Found",
+  NO_SERVICE_PROVIDERS_FOUND: "No Service Providers Found",
+  TRUE: true,
+  TOAST_TIMER: "10000",
+  REVIEW:"REVIEW",
+  PENDING_USER:"PENDING_USER",
+  FAMILY_MEMBER:"FAMILY_MEMBER",
+  EDIT_SERVICE_PROVIDER_EMAIL:"editedServiceProviderEmail",
+  EDIT_PROFILE_DETAILS:"Edit Profile Detail",
+  PREVIOUS_EMAIL:"previousEmail",
+  DATE_DD_MM_YYYY:"DD-MM-YYYY",
+  DATE_YYYY_MM_DD:"YYYY-MM-DD",
+  CACHED_PROFILE_IMAGE:"cachedProfileImage"
+ };
+
+export const ERROR_MESSAGE = {
+  SOMETHING_WENT_WRONG: "Something went wrong please try again later",
+  UNDER_REVIEW: "Your profile is under review. Editing is not allowed at this stage.",
+  DELETION_NOT_ALLOWED:"Your profile is under review. Account deletion is disabled.",
+ ADD_FAMILY_MEMBER_NOT_ALLOWED: "Your profile is under review. You cannot add family members at this time.",
+ CHANNGE_PASSWORD_NOT_ALLOWED:"Your profile is under review. Password change is temporarily disabled.",
+PREVIEW_SMART_CARD: "Your profile is under review. Smart card preview is disabled.",
+
+};
+
+export const ROUTE_CONSTANTS = {
+  LOGINPAGE: "/signin",
+  CONFIRM_FORGOT_PASSWORD: "/forgot-password/confirm",
+  FORGOT_PASSWORD: "/forgot-password",
+  REGISTRATION_SUCCESSFUL: "/registration-successful",
+  SIGN_UP_ADMIN: "/sign-up/admin",
+  SIGN_UP_USER: "/sign-up/user",
+  PROMOTER_HOME: "/promoter/promoter-management",
+  ADMIN_HOME: "/admin/admin-management",
+  USER_HOME: "/user/service-providers",
+  ADMIN_SERVICE_PROVIDER: "/admin/service-providers",
+  PROMOTER_SERVICE_PROVIDER: "/promoter/service-providers",
+  HELP:"/help",
+  USER_EDIT_PAGE:"/user/edit-profile",
+  ADMIN_EDIT_PAGE:"/admin/edit-profile",
+  USER_LANDING_PAGE:"/user/service-providers",
+  ADD_FAMILY_MEMBER:"/user/add-family-member",
+  ADMIN_MANAGEMENT_MANAGEMENT:"/admin/admin-management"
+};
+
+export const JOINS_AS_CONSTANTS = {
+  HEADING: "Join our Network as Admin Or User",
+  ADMIN_HEADER: "Admin",
+  USER_HEADER: "User",
+  ALREADY_HAVE_ACCOUNT_TEXT: "Already have an account?",
+  LOGIN_TEXT: "Log In",
+};
+
+export const NAVBAR_CONSTANT = {
+  LOGIN_TEXT: "Login",
+  NEED_HELP: "Need Help",
+  REGISTER_TEXT: "Register",
+  HEADING_WITHOUT_LOGIN: "JAGADEVA KUTUMBAKAM",
+};
+
+export const LANDING_PAGE_INTRO_CONSTANTS = {
+  HEADING: `अयं बन्धुरयं नेति गणना लघुचेतसाम्| उदारचरितानाम् तु वसुधैव कुटुम्बकम्||`,
+  SUBHEADING: `ಇವರು ನಮ್ಮವರು, ಇವರು ನಮ್ಮವರಲ್ಲ - ಎಂದು ತಾರತಮ್ಯ ಮಾಡುವವರು ಸಣ್ಣ ಮನಸ್ಸಿನವರು. ವಿಶಾಲಹೃದಯಿಗಳು ವಿಶ್ವವನ್ನೇ  ಒಂದು ಕುಟುಂಬವೆಂದು ಭಾವಿಸುತ್ತಾರೆ.`,
+  DESCRIPTION: `Those who discriminate "some are our family & others are not" - are small minded people. The open-hearted people consider the "Universe as one Family."`,
+};
+
+
+export const SIGNUP_CONSTANTS = {
+  SIGN_UP_TEXT: "Sign Up as",
+  TERMS_TEXT: "I agree to the ",
+  TERMS_LINKS: {
+    TERMS: "Vasudhaiva Kutumbakam Terms",
+    PRIVACY: "Privacy Policy",
+  },
+  BUTTON_TEXT: "Sign Up",
+  FORM_FIELDS: {
+    FULL_NAME_LABEL: "Full Name As Per Aadhaar",
+    EMAIL_LABEL: "Email",
+    PASSWORD_LABEL: "Password",
+    CONFIRM_PASSWORD_LABEL: "Confirm Password",
+    MOBILE_NUMBER_LABEL: "Mobile Number",
+    DATE_OF_BIRTH_LABEL: "Date-Of-Birth",
+    ADDRESS_LABEL: "Address",
+    AADHAAR_CARD_NUMBER_LABEL: "Aadhaar Card Number",
+    PAN_CARD_NUMBER_LABEL: "Pan Card Number",
+    OCCUPATION: "Occupation",
+    WORKPLACE: "WorkPlace",
+    ANNUAL_INCOME: "Annual Income Before Deducting Household Expenses",
+    TYPE_OF_SEVA: "Select Seva Type",
+    SEVA_PLACE: "Seva Place",
+  },
+  LOCAL_STORAGE_TOKEN: "AUTH_TOKEN",
+  ADMIN: "Admin",
+  USER: "User",
+  PROMOTER: "Promoter",
+  SIGNUP_SUCCESS: "Registration successful!",
+};
+
+export const RESET_PASSWORD_CONSTANTS = {
+  TITLE: "Set New Password",
+  NEW_PASSWORD_LABEL: "New Password",
+  CONFIRM_PASSWORD_LABEL: "Confirm Password",
+  PASSWORD_MISMATCH_ERROR: "Passwords do not match.",
+  SUCCESS_MESSAGE: "Password reset successfully.",
+  BACK_BUTTON_TEXT: "Back to website",
+  SET_PASSWORD_BUTTON_TEXT: "Set Password",
+  SET_NEW_PASSWORD_MESSAGE:
+    "Enter a new password to reset the password on your account.",
+  RESET_LINK_SENT_SUCCESS_TITLE: "Reset Link sent Successfully!",
+};
+
+export const CHANGE_PASSWORD = {
+  TITLE: "Change Password",
+
+  BUTTONS: {
+    back: "Back",
+    change: "Change",
+  },
+};
+
+export const UPLOAD_FILE_CONSTANTS = {
+  AADHAAR_CARD_FILE: "Attach Aadhaar Card",
+  PROFILE_PHOTO: "Attach Profile Photo",
+  PAN_CARD_FILE: "Attach Pan Card",
+  ATTACH_FILE_TEXT: "Attach File",
+  FILE_SIZE_TEXT: "Maximum file size 1MB",
+};
+
+export const COLOR_CONSTANTS = {
+  PRIMARY: "#258c05",
+  SECONDARY: "#ffffff",
+  BG_SECONDARY: "#e0e0e0",
+  BLACK: "#000000",
+  ERROR: "#E42525",
+  TEXT: "#333",
+  BORDER_COLOR: "#1EAC6080",
+  BORDER_DARK: "#1EAC60",
+  BRIGHT_ORANGE_V1: "#fc7d07",
+};
+
+export const REGISTRATION_POPUP = {
+  TITLE: "Registration Successful!",
+  MESSAGE:
+    "Your registration has been successfully completed.<br />Welcome to our group!",
+  WELCOME_MESSAGE_ADMIN: "Final approval is required from the Promoter.",
+  WELCOME_MESSAGE_USER:
+    "Final approval is required from the Promoter or Admin.",
+  NOTE: {
+    NOTE_ONE_ADMIN:
+      "Once approved by the Promoter, you will receive a Password on your registered email . You can then log in to the application using your credentials in the website.",
+    NOTE_ONE_USER:
+      "Once approved by the Promoter or Admin, you will receive a Password  on your registered email . You can then log in to the application using your credentials in the website.",
+  },
+  BACK_TO_WEBSITE: "Back to Website",
+};
+
+export const FORGOT_PASSWORD_CONSTANTS = {
+  TITLE: "Forgot Password",
+  MESSAGE: "Please provide your registered mobile number",
+  NOTE: "We will send you an email that will allow you to reset your password.",
+  BACK_TO_SIGNIN: "Back to Sign In",
+  SEND_RESET_LINK: "Send reset link to email",
+  EMAIL_REQUIRED: "Email is required.",
+  RESET_LINK_SENT: "A reset link has been sent to your email address.",
+  RESET_LINK_FAILED: "Failed to send reset link. Please try again later.",
+};
+
+export const STATUS_CODE_CONSTANTS = {
+  OK: "200",
+  CREATED: "201",
+  ACCEPTED: "202",
+};
+
+export const SERVICE_PROVIDER_FORM_CONSTANTS = {
+  FULLNAME: "FullName",
+  EMAIL: "Email",
+  MOBILE_NUMBER: "MobileNumber",
+  ADDRESS: "Address",
+  TYPE_OF_SERVICE: "Type Of Service",
+  SERVICE_PRICE: "Service Price",
+  DISCOUNT_RATE: "Benefits For The Users",
+  EDIT_SERVICE_PROVIDER: "Edit Service Provider",
+};
+
+export const ADMIN_NAVBAR_CONSTANT = {
+  USER_MANAGEMENT: "User Management",
+};
+
+export const PROMOTER_NAVBAR_CONSTANT = {
+  PROMOTER_MANAGEMENT: "Promoter Management",
+  EXPORT_FILE:"Export File"
+};
+
+export const COMMON_NAVBAR_CONSTANTS = {
+  SERVICE_PROVIDERS: "Service Providers",
+  DOWNLOAD_SMART_CARD: "Preview Smart Card",
+  CHANGE_PASSWORD: "Change Password",
+  DELETE_ACCOUNT: "Delete Account",
+  LOGOUT: "Logout",
+};
+
+export const APPROVE_POPUP_CONSTANTS = {
+  HEADING: "Approve",
+  SUB_HEADING: "Approving",
+  FINANCIAL_GRADE: "Financial Grade",
+  SELECT_GRADE: "Select Grade",
+  REMARKS: "Remarks",
+  APPROVE_LABEL: "APPROVE",
+  CANCEL_LABEL: "CANCEL",
+  USER:"USER",
+  ADMIN:"ADMIN",
+  SERVICE_PROVIDER:"SERVICE_PROVIDER",
+  APPROVED : "APPROVED",  
+  asterisk: "*",
+};
+
+export const DENY_POPUP_CONSTANTS = {
+  HEADING: "Reject",
+  SUB_HEADING: "Rejecting",
+  REMARKS: "Remarks",
+  REJECT_LABEL: "REJECT",
+  CANCEL_LABEL: "CANCEL",
+  REJECTED: "REJECTED",
+  USER:"USER",
+  ADMIN:"ADMIN",
+ SERVICE_PROVIDER:"SERVICE PROVIDER",
+  asterisk: "*",
+};
+export const FOOTER_CONSTANTS ={
+  FOOTER_MOBILE_NO:"📞 +91-8105381801",
+  FOOTER_EMAIL:"📧 jagadevakutumbakam@gmail.com",
+  FOOTER_ADDRESS:"🏢 No. 36/38, 8th A Cross Ittumadu,B.S.K. 3rd Stage, Bangalore 560085",
+  HELP:"Help"
+}
+
+export const DELETE_POPUP_CONSTANT = {
+  DELETE_ACCOUNT: "Delete Account",
+  DELETE_SERVICE_PROVIDER: "Delete Service Provider",
+  TITLE: "Are you sure?",
+  MESSAGE: "Do you really want to delete your account?",
+  CANCEL_BUTTON: "Cancel",
+  DELETE_BUTTON: "Delete",
+  REASON:"Remark",
+  ACCOUNT_DELETED_TOAST: "Account deleted Successfully",
+  DELETE_FAMILY_MEMBER_HEADING:
+    "Are you sure you want to delete this family member?",
+  DELETE_SERVICE_PROVIDERS_HEADING:
+    "Are you sure you want to delete this Service Provider?",
+  DELETE_USER_HEADING:
+    "Are you sure you want to delete this user?",
+    DELETE_FAMILY_MEMBER: "Delete Family Member",
+};
+
+export const SMART_CARD_CONSTANTS = {
+  TITLE: "Smart Card",
+  DESCRIPTION: "Your smart card is ready for download. Click below to proceed.",
+  DOWNLOAD_BUTTON_TEXT: "Download",
+  NOT_AVAILABLE_TEXT: "Smart Card not available.",
+  CLOSE_BUTTON_COLOR: "black",
+  DOWNLOAD_BUTTON_COLOR: "#ff5c00",
+};
+
+export const EDIT_PROFILE_CONSTANTS = {
+  FULL_NAME: "fullName",
+  MOBILE_NUMBER: "mobileNumber",
+  EMAIL: "email", 
+  ADDRESS: "address",
+  WORK_PLACE: "workPlace",
+  OCCUPATION: "occupation",
+  SEVA_PLACE: "sevaPlace",
+  STATUS: "status",
+  REMARKS: "remarks",
+  STATUS_DELETE_REQUESTED: "DELETE_REQUESTED",
+  TOAST_SUCCESS_MSG: "Profile update request submitted for approval.",
+  BACK: "Back",
+  UPDATE_PROFILE: "Update Profile",
+  EDITE_USER_DETAILS_HEADING: "Edit Profile Details",
+  MODAL_TITLE: "Profile update request Submitted",
+  MODAL_MESSAGE:
+    "Your request has been successfully submitted. You will see the updated details once it gets approved by the admin or promoter. Until your request is approved or rejected, you won't be able to update any further details.",
+  MODAL_REDIRECT_TEXT: "Redirecting to login in",
+  MODAL_BUTTON_TEXT: "OK",
+  SECONDS: "seconds...",
+  MODAL_MESSAGE_ADMIN:
+  "Your request has been successfully submitted. You will see the updated details once it gets approved by the promoter. Until your request is approved or rejected, you won't be able to update any further details.",
+
+};
+
+export const RATING_MODAL_CONSTANTS = {
+  TITLE: "Rate the Service provider",
+  COMMENT_LABEL: "Comment",
+  COMMENT_REQUIRED_ERROR: "Comment is required.",
+  COMMENT_LENGTH_ERROR: "Comment must be within 512 characters.",
+  CLOSE_BUTTON: "Close",
+  SUBMIT_BUTTON: "Submit",
+  SUCCESS_TOAST: "Feedback submitted successfully",
+};
+
+export const GET_ALL_APPROVED_SERVICE_PROVIDER_CONSTANT = {
+  NO_SERVICE_PROVIDER_FOUND: "No Service Providers Found",
+  SEARCH_QUERY: "search-query",
+  PAGE_NUMBER: 1,
+  PAGE_SIZE: 10,
+  SERVICE_PROVIDER: "SERVICE_PROVIDER",
+    LABEL:{
+    EMAIL:"Email",
+    PHONE:"Phone",
+    SERVICE_TYPE:"Service Type",
+    BENIFITS_OF_USER:"Benifits for users ",
+    RATING:"Rating", 
+  },
+  BUTTON:{
+     RATE_PROVIDER:"Rate Provider"
+  }
+};
+export const FEED_BACK_CONSTANT = {
+  FEED_BACK: "Feedback",
+  OVER_ALL_RATING:"Overall Rating:"
+};
+
+export const CONSENT_POPUP_CONSTANTS = {
+  title: "Consent for Personal Information",
+  description: `By registering on this website, you agree to the collection, storage,
+    and processing of your personal information in accordance with our
+    Privacy Policy. Your data will be used to provide our services,
+    enhance your user experience, and comply with legal requirements. You
+    have the right to withdraw your consent at any time.`,
+  descriptionKannada: `ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಗಾಗಿ ಒಪ್ಪಿಗೆ  
+    ಈ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ನೋಂದಾಯಿಸಿಕೊಳ್ಳುವ ಮೂಲಕ, ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯ
+    ಸಂಗ್ರಹ, ಸಂಗ್ರಹಣೆ ಮತ್ತು ಪ್ರಕ್ರಿಯೆಗೊಳಿಸುವಿಕೆಗೆ ನಮ್ಮ ಗೌಪ್ಯತಾ ನೀತಿಯ
+    ಅನುಸಾರ ನೀವು ಒಪ್ಪುತ್ತೀರಿ. ನೀವು ಯಾವುದೇ ಸಮಯದಲ್ಲಾದರೂ ನಿಮ್ಮ ಒಪ್ಪಿಗೆಯನ್ನು
+    ಹಿಂತೆಗೆದುಕೊಳ್ಳುವ ಹಕ್ಕನ್ನು ಹೊಂದಿದ್ದೀರಿ.`,
+    TERMS_AND_CONDITONS:"I agree to the Terms and Conditions",
+  buttons: {
+    cancel: "Cancel",
+    accept: "Accept & Continue",
+  },
+};
+export const COMMON_PLACEHOLDER_CONSTANTS = {
+  USER_SEARCH_BY_NAME_OR_MOBILE_NUMBER: "Search by name or Type",
+  SEARCH_BY_NAME:"Search by Name",
+  SEARCH_BY_NAME_OR_PHONE: "Search by Name or Phone Number",
+  SERVICE_PROVIDER_SEARCH_PLACEHOLDER: "Search by Type or Name"
+}
+
+export const ADD_FAMILY_MEMBER_MODEL_CONSTANT = {
+  HEADING: "Add dependent family member",
+  UPDATE_POPUP_HEADING: "Update dependent family member",
+  NOTE:"Earning individuals cannot be added as dependents. Please register them as independent users.",
+  LABELS: {
+    fullName: "Full Name",
+    email: "Email",
+    mobileNumber: "Mobile Number",
+    address: "Address",
+    dateOfBirth: "Date Of Birth",
+    aadharNumber: "Aadhaar Number",
+    panNumber: "PAN Number",
+    occupation: "Occupation",
+    relationship: "Relationship",
+    asterisk: "*",
+  },
+
+  DROPDOWN: {
+    father: "Father",
+    mother: "Mother",
+    son: "Son",
+    daughter: "Daughter",
+    sibling: "Sibling",
+    grandfather: "Grandfather",
+    grandmother: "Grandmother",
+    wife: "Wife",
+  },
+
+  BUTTONS: {
+    cancel: "Cancel",
+    submit: "Submit",
+    update: "Update",
+  },
+};
+
+export const TABLE_CONSTANTS = {
+  DELETE_LABEL: "Delete",
+  APPROVE_LABEL: "Approve",
+  REJECT_LABEL: "Reject",
+  EDIT_LABEL: "Edit",
+};
+
+export const LOADER_COLOR = {
+  ICON_COLOR: "#0080FF",
+};
+
+export const NAVBAR_DROPDOWN_CONSTANTS = {
+  PROMOTER: [
+    {
+      logo: "",
+      label: "Promoter Management",
+      navigateTo: "/promoter/promoter-management?active",
+    },
+    {
+      logo: "",
+      label: "Service Providers",
+      navigateTo: "/promoter/service-providers",
+    },
+  ],
+  ADMIN: [
+    {
+      logo: "",
+      label: "User Management",
+      navigateTo: "/admin/admin-management",
+    },
+    {
+      logo: "",
+      label: "Service Providers",
+      navigateTo: "admin/service-providers",
+    },
+  ],
+  USER: [
+    {
+      logo: "",
+      label: "Service Providers",
+      navigateTo: "user/service-providers",
+    },
+  ],
+};
+
+export const ALLOWED_SEARCH_PATHS = [
+  ROUTE_CONSTANTS.USER_HOME,
+  ROUTE_CONSTANTS.ADMIN_HOME,
+  ROUTE_CONSTANTS.ADMIN_SERVICE_PROVIDER,
+  ROUTE_CONSTANTS.PROMOTER_HOME,
+  ROUTE_CONSTANTS.PROMOTER_SERVICE_PROVIDER,
+];
+
+export const APPROVE_NOTIFICATION_POPUP_CONSTANTS = {
+  TITLE: "Approval Pending",
+  MESSAGE:
+    "Once your details are approved by the Admin or Promoter, you will be able to see the Smart Card for your family member in your account.",
+  CLOSING_TEXT: "Closing in",
+  BUTTON_TEXT: "OK",
+  UPDATE_REQUEST_MESSAGE: "After your update request is approved by the Admin or Promoter, you’ll be able to modify or delete your family member's details from your account.",
+};
+
+export const HELP_CONSTANTS = {
+  TITLE: "Need Assistance?",
+  LIST_ITEMS: [
+    "\u{1F4CC} Procedure for registration as User",
+    "\u{1F4CC} Procedure for registration as Admin",
+    "\u{1F4CC} Format to upload files"
+  ],
+  BUTTON_TEXT: "Back to Home",
+  BUTTON_WIDTH: "200px",
+  FORMATE_FOR_SEVA_TYPE:"Format to upload Seva Type Certificate",
+  FORMATE_FOR_FINANCIAL_GRADE:"Format to upload Financial Grade Certificate"
+};
+
+export const INSTRUCTION_CONSTANT={
+
+     userInstructions : [
+    "Full Name (as per Aadhaar) – Enter your name exactly as mentioned on your Aadhaar card.",
+    "Email – Provide a valid email address for official communication.",
+    "Mobile Number – Enter your active mobile number linked with your Aadhaar.",
+    "Date of Birth (DD/MM/YYYY) – Enter your date of birth in the specified format as per your Aadhaar card.",
+    "Address – Provide your complete residential address as per your Aadhaar card.",
+    "Occupation – Specify your current occupation.",
+    "Workplace – Mention the name of your organization or place of work.",
+    "Seva Place – Provide details of the seva place associated with your application.",
+    "Seva Type – Select the appropriate seva type from the available options.",
+    "Annual Income – Accurately state your household income before deducting expenses.",
+    "Aadhaar Card Number – Enter your 12-digit Aadhaar number.",
+    "PAN Card Number – Provide your 10-digit PAN number.",
+    "Upload Aadhaar Card – Upload a clear, scanned copy of your Aadhaar card (JPEG/PDF).",
+    "Upload PAN Card – Upload a clear, scanned copy of your PAN card (JPEG/PDF).",
+    "Upload Financial Certificate – Submit a valid financial certificate as proof of income (JPEG/PDF).",
+    "Upload Seva Certificate (Optional) – Upload a seva certificate if available (JPEG/PDF).",
+  ],
+  
+   adminInstructions : [
+    "Full Name (as per Aadhaar) – Enter your name exactly as mentioned on your Aadhaar card.",
+    "Email – Provide a valid email address for official communication.",
+    "Mobile Number – Enter your active mobile number linked with your Aadhaar.",
+    "Date of Birth (DD/MM/YYYY) – Enter your date of birth in the specified format as per your Aadhaar card.",
+    "Address – Provide your complete residential address as per your Aadhaar card.",
+    "Aadhaar Card Number – Enter your 12-digit Aadhaar number.",
+    "PAN Card Number – Provide your 10-digit PAN number.",
+    "Upload Aadhaar Card – Upload a clear, scanned copy of your Aadhaar card (JPEG/PDF).",
+    "Upload PAN Card – Upload a clear, scanned copy of your PAN card (JPEG/PDF).",
+  ],
+  CHECK_ICON:"✔️",
+  CLOSE:" Close",
+  USER_INSTRUCTION_HEADING:"User Registration Instructions",
+  ADMIN_INSTRUCTION_HEADING:"Admin Registration Instructions",
+  USER:"user"
+
+}
+
+export const VIEW_DETAILS ={
+  BUTTONS :{
+    viewdocument : "View Document"
+  },
+  VIEW_PROFILE_PHOTO:"View Profile Photo",
+  VIEW_DOCUMENT:"View Document",
+  OLD:"Old",
+  NEW:"New",
+  VIEW_OLD_PHOTO:"View Old Profile Photo",
+  VIEW_OLD_PHOTO_NA:"Old Profile Photo: NA",
+  VIEW_NEW_PROFILE_PHOTO:"View New Profile Photo",
+    VIEW_NEW_PROFILE_PHOTO_NA:"New Profile Photo: NA",
+    VIEW_DETAILS:"View Details",
+    BELONG_TO:"Belongs To"
+}
+
+export const COMMON_ICONS = {
+  ICONS :{
+    cancel :"✖"
+  }
+}
+
+export const ERROR_FALLBACK_CONSTANT = {
+  BUTTONS : {
+    GO_BACK : "Go Back"
+  },
+  FIRST_HEADING : "Oops!!!   Something went wrong.....",
+  SECOND_HEADING : "Sorry, we can't process your request at this moment. Please try again later"
+}
+
+export const VIEW_SERVICE_PROVIDER_DETAILS = {
+  FIELDS_TO_COMPARE: [
+    { label: "Service Name", key: "serviceName" },
+    { label: "Email", key: "email" },
+    { label: "Mobile", key: "mobileNumber" },
+    { label: "Type of Service", key: "typeOfService" },
+    { label: "Address", key: "address" },
+    { label: "Discount Rate", key: "discountRate" },
+    { label: "Average Ratings", key: "avgRatings" },
+    { label: "Status", key: "activationStatus" },
+    { label: "Remarks", key: "remarks" },
+  ],
+  TITLE: "Service Provider Details",
+  DEFAULT_VALUE: "N/A",
+  OLD_LABEL: "Old Data",
+  NEW_LABEL: "New Data",
+};
+
+export const FILES={
+  SEVA_CERTIFICATE:"Seva Certificate",
+  FINACIAL_CERTIFICATE:"Financial Certificate"
+}
+
+export const PROMOTER_MANAGEMENT={
+  DELETED_FAMILY:"DELETED_FAMILY",
+  DELETED:"DELETED",
+  REVIEW:"REVIEW",
+  PENDING:"PENDING",
+  SERVICE_PROVIDERS_DELETE_REQUEST:"Service Provider Delete Requests",
+  DELETED_SERVICE_PROVIDER:"DELETED_SERVICE_PROVIDER",
+  FAMILY_UPDATE_REQUEST:"Family Update Requests",
+  DELETE_REQUESTED:"DELETE_REQUESTED"
+}
+
+export const LOGIN_CONSTANT={
+  SUB_TITLE:"We're excited to see you again!",
+  WELCOME_BACK:"Welcome back"
+}

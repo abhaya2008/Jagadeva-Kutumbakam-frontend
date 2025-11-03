@@ -1,0 +1,71 @@
+@import "@src/styles/StyleVariables.scss";
+$font-family: "Poppins", sans-serif;
+
+.main-admin-container {
+  height: calc(100vh - 120px);
+  z-index: -1;
+  position: absolute;
+  top: 100px;
+  width: 95%;
+  overflow: hidden;
+  padding: 0px 30px 20px;
+  .no-result-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 14%;
+  }
+  .user-name {
+    cursor: pointer;
+    color: $link-text;
+    &:hover {
+      color: $link-on-hover;
+    }
+  }
+
+  .tabs {
+    height: 40px;
+    align-items: center;
+    border: 1px solid $light-orange;
+    border-radius: 8px;
+    background: $secondary-color;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+
+    .tab {
+      padding: 5px;
+      font-family: Poppins;
+      font-weight: 600;
+      font-size: 14px;
+      line-height: 21px;
+      letter-spacing: 0%;
+      color: $bright-orange-v1;
+      cursor: pointer;
+    }
+
+    .active-tab {
+      border-bottom: 3px solid $burnt-orange;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .main-admin-container {
+    top: 120px;
+    width: 93%;
+    padding: 10px;
+    .tabs {
+      overflow-x: auto;
+      overflow-y: hidden;
+      border: none;
+      white-space: nowrap;
+      flex-wrap: nowrap;
+      -webkit-overflow-scrolling: touch;
+      padding: 0px;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+  }
+}

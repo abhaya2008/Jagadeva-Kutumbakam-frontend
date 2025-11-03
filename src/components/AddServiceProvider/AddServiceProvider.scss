@@ -1,0 +1,147 @@
+@import "@src/styles/StyleVariables.scss";
+$font-family: "Poppins", sans-serif;
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: $overlay-bg;
+  z-index: 4;
+}
+
+.main-service-form-container {
+  width: 600px;
+  max-width: 100%;
+  height: auto;
+  max-height: 95vh;
+  overflow-y: auto;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  position: fixed;
+  background: $secondary-color;
+  border: 1px solid $pastel-orange;
+  box-shadow: 0px 0px 10px 0px $semi-transparent-black;
+  z-index: 5;
+  padding: 20px;
+
+  .modal-header {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .title {
+      padding: 16px 0;
+      color: $bright-orange;
+      font-size: 24px;
+      width: 100%;
+      text-align: center;
+    }
+  }
+
+  .service-provider-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 25px;
+
+    .sub-form {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 16px;
+
+      .form-fields {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+
+        .label-required {
+          color: $required-color;
+        }
+      }
+    }
+
+    .form-actions {
+      width: 143px;
+      height: 33px;
+      margin-top: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 16px;
+
+      .backbutton {
+        width: 66px;
+        height: 33px;
+        border-radius: 12px;
+        border-width: 1px;
+        gap: 10px;
+        padding: 6px 16px;
+        border: 1px solid $pastel-orange;
+        color: $pastel-orange;
+        font-weight: 400;
+        font-size: 14px;
+        background-color: $secondary-color;
+        cursor: pointer;
+        &:hover {
+          color: $pure-black;
+          border: 1px solid $pure-black;
+        }
+      }
+      .add-button {
+        width: 61px;
+        height: 33px;
+        border-radius: 12px;
+        gap: 10px;
+        padding: 6px 16px;
+        background: $bright-orange;
+        font-weight: 400;
+        font-size: 14px;
+        color: $secondary-color;
+        border: none;
+        cursor: pointer;
+        &:hover {
+          background-color: $bright-orange-v1;
+        }
+      }
+    }
+  }
+}
+
+.css-18seuro-MuiFormHelperText-root.Mui-error {
+  color: $crimson-red;
+  position: absolute;
+  top: 2px;
+}
+@media (max-width: 768px) {
+  .main-service-form-container {
+    width: 90%;
+    bottom: 0px;
+    transform: none;
+    left: 0;
+    border-radius: 8px 8px 0px 0px;
+  }
+
+  .modal-header .title {
+    font-size: 20px;
+  }
+
+  .form-actions {
+    align-items: stretch;
+  }
+}

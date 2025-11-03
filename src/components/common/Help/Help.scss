@@ -1,0 +1,114 @@
+@import "@src/styles/StyleVariables.scss";
+
+.help-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(to right, $primary-orange, $secondary-orange);
+  padding: 30px 16px;
+  box-sizing: border-box;
+  margin-top: 20px;
+  flex-wrap: wrap;
+
+  @media (max-width: 768px) {
+    padding: 20px 12px;
+    margin-top: 10px;
+  }
+}
+
+.help-section {
+  background-color: $white-bg;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0px 8px 20px $modal-box-shadow;
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+  margin-top: 25px;
+
+  @media (max-width: 768px) {
+    padding: 20px;
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .action {
+    width: 100%;
+    margin-top: 24px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .help-title {
+    font-size: 22px;
+    font-weight: bold;
+    color: $dark-gray-text;
+    margin-top: 2px;
+
+    @media (max-width: 480px) {
+      font-size: 18px;
+    }
+  }
+
+  .help-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+      font-size: 16px;
+      padding: 12px;
+      background: $light-gray-bg;
+      margin-bottom: 10px;
+      border-radius: 8px;
+      transition: 0.3s ease;
+      font-weight: 500;
+      color: $medium-gray-text;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      &:hover {
+        background: $card-hover-bg;
+        transform: translateY(-2px);
+      }
+
+      @media (max-width: 480px) {
+        font-size: 14px;
+        padding: 10px;
+      }
+    }
+  }
+
+  .nested-help-list {
+    list-style: none;
+    padding-left: 16px;
+    margin-top: 5px;
+    width: 100%;
+
+    li {
+      font-size: 14px;
+      padding: 10px;
+      background: $nested-list-bg;
+      border-radius: 6px;
+      color: $dark-gray-text;
+      transition: 0.3s ease;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      &:hover {
+        background: $card-hover-bg;
+        transform: translateY(-1px);
+      }
+
+      @media (max-width: 480px) {
+        font-size: 13px;
+        padding: 8px;
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+@import "@src/styles/StyleVariables.scss";
+
+.asterik{
+    color: $cancel-color;
+}
+.error-and-count-container{
+    display: flex;
+    justify-content: space-between;
+
+    .count{
+        text-align: right;
+        font-size: 12px;
+    }
+    .error{
+        visibility: hidden;
+    }
+}

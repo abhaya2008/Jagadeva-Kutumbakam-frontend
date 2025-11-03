@@ -1,0 +1,101 @@
+@import "@src/styles/StyleVariables.scss";
+
+.registration-success-container {
+  background-image: url("@src/assets/jpg/image.png");
+  .registration-popup-overlay {
+    height: 106vh;
+
+    .registration-popup-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      margin-top: 50px;
+
+      .heading {
+        height: 48px;
+        font-size: 32px;
+        font-weight: 700;
+        line-height: 48px;
+        color: $text-color;
+        margin-bottom: 5 px;
+        text-align: center;
+
+        .register-popup-title {
+          font-size: 20px;
+        }
+      }
+      .congratulation-message {
+        margin: auto;
+        width: 90%;
+        .register-highlight {
+          font-size: 16px;
+          font-weight: 600;
+          line-height: 24px;
+          letter-spacing: 0.5px;
+          color: $text-color;
+        }
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        letter-spacing: 0.5px;
+        text-align: center;
+        color: $color-gray;
+      }
+    }
+    .final-activation-paragraph {
+      text-align: center;
+      width: 400px;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 24px;
+      letter-spacing: 0.5px;
+
+      .final-activation-text {
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 24px;
+        letter-spacing: 0.5px;
+        text-align: center;
+        margin: 4px 0 4px 0;
+      }
+
+      .check-email-text {
+        color: $color-gray;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        letter-spacing: 0.5px;
+        text-align: center;
+      }
+    }
+    .svg-container {
+      margin-left: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .registration-resend-link-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 10px;
+      height: 70px;
+
+      .btn-container {
+        display: flex;
+        gap: 20px;
+
+        .registration-btn {
+          line-height: 21px;
+          font-size: 14px;
+          background-color: $sign-up-bg;
+
+          &:hover {
+            background-color: $pastel-orange;
+          }
+        }
+      }
+    }
+  }
+}

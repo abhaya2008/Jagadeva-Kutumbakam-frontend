@@ -1,0 +1,114 @@
+// @import "@src/styles/StyleVariables.scss";
+// $font-family: "Poppins", sans-serif;
+
+// .table-service-wrapper {
+//   width: 100%;
+//   max-width: 100%;
+//   border-radius: 8px;
+//   border: 1px solid $soft-gray;
+//   background: $secondary-color;
+//   min-height: 400px;
+//   max-height: 450px;
+//   overflow-y: auto;
+
+//   .name-link {
+//     text-decoration: none;
+//   }
+
+//   table {
+//     width: 100%;
+//     border-collapse: collapse;
+//     table-layout: auto;
+//     margin-bottom: 30px;
+//   }
+
+//   thead {
+//     background-color: $light-patel-orange;
+//     position: sticky;
+//     top: 0;
+//     z-index: 2;
+
+//     th {
+//       padding: 12px 16px;
+//       text-align: left;
+//       font-weight: bold;
+//       white-space: nowrap;
+//     }
+
+//     .action-header {
+//       padding-left: 16px;
+//     }
+//   }
+
+//   tbody {
+//     tr {
+//       td {
+//         padding: 10px 16px;
+//         text-align: left;
+//         white-space: nowrap;
+//         text-overflow: ellipsis;
+
+//         .full-name {
+//           text-decoration: none;
+//           cursor: pointer;
+//         }
+//       }
+//     }
+
+//     .button-actions {
+//       display: flex;
+//       justify-content: flex-start;
+//       gap: 16px;
+
+//       .approved-button {
+//         width: 68px;
+//         height: 24px;
+//         border-radius: 8px;
+//         background: $approve-button-color;
+//         padding: 3px 8px;
+//         font-weight: 400;
+//         font-size: 12px;
+//         line-height: 18px;
+//         color: $secondary-color;
+//         border: none;
+//         cursor: pointer;
+//       }
+
+//       .deny-button {
+//         width: 68px;
+//         height: 24px;
+//         border-radius: 8px;
+//         background: $reject-button-color;
+//         padding: 3px 8px;
+//         font-weight: 400;
+//         font-size: 12px;
+//         line-height: 18px;
+//         color: $secondary-color;
+//         border: none;
+//       }
+//     }
+
+//     .delete-button {
+//       .deny-button {
+//         width: 68px;
+//         height: 24px;
+//         border-radius: 8px;
+//         background: $reject-button-color;
+//         padding: 3px 8px;
+//         font-weight: 400;
+//         font-size: 12px;
+//         line-height: 18px;
+//         color: $secondary-color;
+//         border: none;
+//         cursor: pointer;
+//       }
+//     }
+//   }
+
+//   .no-result-container {
+//     display: flex;
+//     justify-content: center;
+//     align-items: center;
+//     height: 300px;
+//   }
+// }

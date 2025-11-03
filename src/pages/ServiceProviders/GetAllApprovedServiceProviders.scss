@@ -1,0 +1,32 @@
+.main-service-providers-container {
+  height: calc(93vh - 100px);
+  width: 94%;
+  top: 100px;
+  margin: 0 auto;
+  padding: 20px;
+  position: relative;
+  @media (max-width: 786px) {
+    margin-top: 2%;
+  }
+
+  .no-result-container {
+    height: 400px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .providers-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 40px;
+  }
+}
+@media (max-width: 768px) {
+  .main-service-providers-container {
+    padding: 10px;
+  }
+}

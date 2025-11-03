@@ -1,0 +1,14 @@
+@import "@src/styles/StyleVariables.scss";
+
+.spinner-container {
+  height: 100vh;
+  width: 100vw;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: $loader-bg; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100000; 
+}

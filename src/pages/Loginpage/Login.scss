@@ -1,0 +1,237 @@
+@import "@src/styles/StyleVariables.scss";
+
+.navbar-logo-login {
+  position: absolute;
+  z-index: 6;
+  padding: 10px;
+  top: 0;
+}
+.main-login-conatainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: $color-background;
+  border-radius: 12px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  img {
+    position: absolute;
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+  }
+
+  .login-content-container {
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    margin: 10px;
+
+    @media (min-width: 320px) and (max-width: 375px) {
+      width: 400px;
+      height: 390px;
+      margin-top: 15%;
+    }
+    @media (min-width: 375px) and (max-width: 720px) {
+      width: 350px;
+      height: 390px;
+      margin-top: 15%;
+    }
+    @media (min-width: 720px) {
+      width: 520px;
+      height: 400px;
+    }
+    @media (orientation: landscape) and (max-height: 480px) {
+      width: 400px;
+    }
+    .login-section {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      height: 100%;
+      margin: 16px 0 16px 0px !important;
+
+      @media (min-width: 320px) {
+        width: 400px;
+        height: 432px;
+        margin-top: 50px;
+      }
+
+      @media (max-width: 420px) {
+        width: 280px;
+        height: 432px;
+        margin-top: 50px;
+      }
+
+      .login-title {
+        height: 24px;
+        margin: 0 0 15px 0;
+        font-weight: 500;
+        font-size: 24px;
+        line-height: 60px;
+        letter-spacing: 0%;
+        text-align: center;
+
+        @media (min-width: 320px) {
+          font-weight: 500;
+          font-size: 30px;
+        }
+
+        @media (max-width: 420px) {
+          font-weight: 500;
+          font-size: 30px;
+        }
+      }
+
+      .login-subtitle {
+        margin: 0 0 10px 0;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 36px;
+        letter-spacing: 0%;
+        text-align: center;
+        color: #666666;
+
+        @media (min-width: 320px) {
+          font-weight: 400;
+          font-size: 18px;
+          line-height: 40px;
+          letter-spacing: 0%;
+          text-align: center;
+        }
+      }
+
+      .login-form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 26px;
+        width: 100%;
+        margin: 0 10px;
+
+        .css-18seuro-MuiFormHelperText-root.Mui-error {
+          font-size: 9px;
+          position: absolute;
+          top: 90%;
+
+          @media (max-width: 768px) {
+            font-size: 7px;
+            position: absolute;
+            top: 90%;
+          }
+        }
+        .label-required {
+          color: $required-color;
+        }
+
+        @media ((min-width: 1320px) and (min-width:1520px)) {
+          max-width: 798px;
+        }
+      }
+
+      .actions {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+
+        .disabled {
+          background-color: $grey;
+          cursor: not-allowed;
+          color: $modal-content-bg;
+          opacity: 0.6;
+        }
+        .view-details-button {
+          margin-bottom: -8px;
+        }
+
+        .forgot-password {
+          white-space: nowrap;
+          color: $primary-color;
+          text-decoration: none;
+          font-weight: 400;
+          font-size: 16px;
+
+          @media (max-width: 425px) {
+            font-weight: 400;
+            font-size: 12px;
+            color: $bright-orange;
+            line-height: 100%;
+            letter-spacing: 0%;
+            text-align: center;
+          }
+        }
+
+        button {
+          text-transform: none;
+          font-size: 14px;
+        }
+      }
+      .terms {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        font-size: 12px;
+        margin-bottom: 12px;
+        font-weight: 400;
+        line-height: 18px;
+        white-space: nowrap;
+        text-align: left;
+        text-underline-position: from-font;
+        text-decoration-skip-ink: none;
+        padding: 5px;
+        margin-top: 15px;
+        gap: 5px;
+        p {
+          position: relative;
+          margin-top: 0px;
+
+          @media (max-width: 420px) {
+            font-weight: 400;
+            font-size: 12px;
+            line-height: 100%;
+            letter-spacing: 0%;
+          }
+        }
+        .sign-up-link {
+          color: $primary-color;
+          text-decoration: none;
+          font-weight: 500;
+          font-size: 12px;
+
+          @media (max-width: 420px) {
+            font-weight: 400;
+            font-size: 12px;
+            line-height: 100%;
+            letter-spacing: 0%;
+            color: $bright-orange;
+          }
+        }
+      }
+      @media ((min-width: 1024px) and (max-width:1324px)) {
+        width: 500px;
+        margin-top: 100px;
+        display: flex;
+      }
+    }
+    .joinsAsAdminOrUser {
+      width: 100%;
+      height: 100%;
+      position: fixed;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: $overlay-bg;
+    }
+  }
+}

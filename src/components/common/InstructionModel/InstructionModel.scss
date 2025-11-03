@@ -1,0 +1,103 @@
+@import "@src/styles/StyleVariables.scss";
+
+.modal-overlay {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: $modal-bg;
+  z-index: 5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .instruction-modal-content {
+    background: $card-background;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px $light_modal-bg;
+    width: 500px;
+    max-width: 90%;
+    text-align: center;
+    position: relative;
+    min-height: 70vh;
+    overflow: hidden;
+
+    h2 {
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+
+    @media (min-width: 320px) and (max-width: 375px) {
+      height: 390px;
+      position: absolute;
+      bottom: 0px;
+    }
+
+    @media (min-width: 375px) and (max-width: 720px) {
+      height: 400px;
+      position: absolute;
+      border-radius: 8px 8px 0px 0px;
+      bottom: 0px;
+    }
+    @media (min-width: 720px) {
+      height: 430px;
+    }
+
+    .instruction-list {
+      list-style: none;
+      padding: 0;
+      text-align: left;
+      max-height: 300px;
+      overflow-y: auto;
+      width: 100%;
+      margin: 20px 0;
+      min-height: 30vh;
+
+      @media (min-width: 320px) and (max-width: 768px) {
+        max-height: 50vh;
+      }
+
+      li {
+        font-size: 14px;
+        padding: 8px;
+        background: $light-gray-bg;
+        margin-bottom: 5px;
+        border-radius: 6px;
+        display: flex;
+        align-items: center;
+        text-indent: -25px;
+        padding-left: 30px;
+      }
+    }
+
+    .close-btn {
+      background: $bright-orange-v1;
+      color: $white-bg;
+      padding: 8px;
+      border: none;
+      cursor: pointer;
+      width: 60%;
+      height: 35px;
+      border-radius: 5px;
+      font-size: 14px;
+      margin-right: 15%;
+      position: absolute;
+      &:hover {
+        background: $light-orange;
+        color: $secondary-color;
+      }
+
+      @media (min-width: 320px) and (max-width: 375px) {
+        bottom: 0px;
+        position: relative;
+        margin-left: 25%;
+        margin-top: -20px;
+      }
+      @media (min-width: 375px) and (max-width: 768px) {
+        bottom: 0px;
+        position: relative;
+        margin-left: 25%;
+      }
+    }
+  }
+}

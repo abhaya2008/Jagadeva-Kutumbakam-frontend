@@ -1,0 +1,111 @@
+@import "@src/styles/StyleVariables.scss";
+
+.view-details-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 6px;
+  width: 100%;
+  padding: 5px 10px;
+  flex-wrap: wrap;
+  scroll-behavior: smooth;
+
+  .view-details-label {
+    width: 140px;
+    flex-shrink: 0;
+    strong {
+      font-family: Poppins, sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      line-height: 1.5;
+      white-space: normal;
+      color: $pure-black;
+      display: block;
+      text-align: left;
+    }
+  }
+
+  .view-details-value {
+    flex: 1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    min-width: 0;
+    width: auto;
+    overflow: visible;
+
+    .data-value {
+      font-weight: 500;
+      font-size: 13px;
+      line-height: 1.5;
+      color: $text-line;
+      display: block;
+      overflow-wrap: break-word;
+      word-break: break-word;
+      text-overflow: ellipsis;
+      margin-left: 0;
+
+      @media (max-width: 420px) {
+        width: 100%;
+      }
+    }
+  }
+
+  .preview-link {
+    text-decoration: none;
+
+    Button {
+      min-height: 25px;
+      color: $dim-gray;
+      background: $light-gray;
+      border-radius: 5px;
+      border: none;
+      padding: 4px 8px;
+
+      &:hover {
+        background: $pastel-orange;
+        color: $pure-black;
+        transition: 0.4s;
+        cursor: pointer;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .view-details-container {
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  .view-details-label {
+    width: 100%;
+  }
+
+  .view-details-value {
+    width: 100%;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .view-details-container {
+    gap: 4px;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+
+@supports (-webkit-touch-callout: none) {
+  .view-details-container {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .view-details-value {
+    -webkit-user-select: none;
+    user-select: none;
+  }
+}

@@ -1,0 +1,116 @@
+@import "@src/styles/StyleVariables.scss";
+
+.asterisk {
+  color: $required-color;
+}
+
+.error {
+  margin: 0 0 0 5px;
+}
+
+.css-8hz2rs-MuiTypography-root-MuiDialogTitle-root {
+  border-bottom: 1px solid $border-bottom;
+  padding: 15px 0px;
+}
+
+.DatePicker {
+  margin-top: 10px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+  padding: 15px 0px 0px 0px;
+  border-top: 1px solid $border-bottom;
+}
+
+.upload-files {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 16px;
+  padding: 8px 0px;
+
+  .file-links,
+  .link-item {
+    gap: 4px;
+    margin-top: 8px;
+    text-align: center;
+    cursor: pointer;
+    color: #1976d2;
+    text-decoration: underline;
+
+  }
+
+  .upload-btn {
+    height: 50px;
+    width: auto;
+    display: flex;
+    padding: 14px 16px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    border: none;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 14px;
+    cursor: pointer;
+    gap: 4px;
+    transition: 0.3s;
+    background-color: #ec6b2b;
+    color: white;
+
+    &:hover {
+      background-color: #fc5807;
+    }
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.css-16htz67-MuiPaper-root-MuiDialog-paper {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.css-16htz67-MuiPaper-root-MuiDialog-paper {
+  border: 1px solid $sign-up-bg;
+}
+
+.css-13meb6w-MuiInputBase-input-MuiOutlinedInput-input:focus {
+  color: $pastel-orange;
+}
+
+.css-1by715o-MuiFormLabel-root-MuiInputLabel-root {
+  color: $pastel-orange;
+}
+
+.note {
+  font-size: 14px;
+  padding: 0 20px;
+  font-weight: 600;
+
+  >span {
+    color: $error-red;
+    font-weight: 400;
+  }
+}
+
+@media (max-width: 768px) {
+  .upload-files {
+    display: grid;
+    grid-template-columns: auto;
+    grid-template-rows: 1fr 1fr;
+  }
+}

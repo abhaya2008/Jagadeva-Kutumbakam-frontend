@@ -1,0 +1,203 @@
+@import "@src/styles/StyleVariables.scss";
+$font-family: "Poppins", sans-serif;
+
+.main-service-form {
+  background-image: url("@src/assets/jpg/image.png");
+  background-size: stretch;
+  background-repeat: no-repeat;
+  filter: contrast(150%);
+  overflow: hidden;
+  margin: 0 auto;
+  padding: 33px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+
+  .main-service-form-edit-container {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 10px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    .modal-header {
+      background-image: url("@src/assets/jpg/editprofileheadingbg.jpg");
+      padding: 20px;
+      border-radius: 5px;
+      text-align: center;
+      @media (max-width: 520px) {
+        height: 40px;
+      }
+
+      .title {
+        font-weight: 600;
+        color: $bright-orange;
+        margin-bottom: 10px;
+        font-size: 36px;
+        @media (max-width: 520px) {
+          font-size: 20px;
+          width: 100%;
+          margin-top: 20px;
+        }
+      }
+    }
+
+    .service-provider-form {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+
+      .sub-form {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        .form-fields {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 20px;
+          align-items: flex-start;
+          justify-content: flex-start;
+
+          .input {
+            flex: 1;
+          }
+        }
+      }
+
+      .form-actions {
+        display: flex;
+        gap: 25px;
+        justify-content: center;
+        align-items: center;
+        margin-top: 20px;
+
+        .backbutton {
+          background-color: transparent;
+          color: $pure-black;
+          border: 1px solid $pure-black;
+          padding: 10px 20px;
+          border-radius: 5px;
+          cursor: pointer;
+          transition: background-color 0.3s ease, color 0.3s ease;
+          font-weight: 500;
+
+          &:hover {
+            background-color: $pastel-orange;
+            color: $modal-content-bg;
+            border: none;
+          }
+        }
+
+        .add-button {
+          background-color: $bright-orange;
+          color: #fff;
+          padding: 10px 20px;
+          border: none;
+          border-radius: 5px;
+          cursor: pointer;
+          font-weight: 500;
+          transition: background-color 0.3s ease;
+
+          &:hover {
+            background-color: darken($bright-orange, 10%);
+          }
+        }
+      }
+    }
+  }
+  .form-fields {
+    width: 100%;
+  }
+  @media (max-width: 600px) {
+    .form-fields {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .form-fields .input,
+    .form-fields .otp-verification {
+      width: 100%;
+    }
+  }
+
+  .modal-overlay {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: $modal-bg;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .modal-content {
+    background: $modal-content-bg;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    width: 40%;
+
+    p {
+      font-size: 15px;
+    }
+  }
+
+  @media (max-width: 1024px) {
+    .main-service-form-edit-container {
+      padding: 20px;
+    }
+
+    .service-provider-form {
+      .form-actions {
+        gap: 20px;
+
+        .add-button,
+        .backbutton {
+          width: 25%;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .main-service-form-edit-container {
+      padding: 15px;
+    }
+
+    .service-provider-form {
+      .sub-form {
+        .form-fields {
+          flex-direction: column;
+          gap: 15px;
+        }
+      }
+
+      .form-actions {
+        flex-direction: column;
+        gap: 15px;
+
+        .add-button,
+        .backbutton {
+          width: 60%;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 425px) {
+    .service-provider-form {
+      .form-actions {
+        flex-direction: column;
+
+        .add-button,
+        .backbutton {
+          width: 90%;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,97 @@
+@import "@src/styles/StyleVariables.scss";
+$font-family: "Poppins", sans-serif;
+
+.modal-overlay-reject-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: $overlay-bg;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+
+  @media (max-width: 720px) {
+    align-items: flex-end;
+  }
+  .modal-container-reject-popup {
+    background-color: $secondary-color;
+    padding: 30px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 350px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border: 1px solid $bright-orange-v1;
+    @media (min-width: 320px) and (max-width: 375px) {
+      max-width: 83%;
+      border-radius: 10px 10px 0 0;
+      overflow: hidden;
+    }
+    @media (min-width: 375px) and (max-width: 426px) {
+      min-width: 87% !important;
+      border-radius: 10px 10px 0 0;
+      overflow: hidden;
+    }
+  }
+
+  .remarks-container-reject-popup {
+    display: flex;
+    flex-direction: column;
+
+    @media (max-width: 720px) {
+      width: 350px;
+      padding: 0 20px;
+    }
+  }
+
+  .header-reject-popup {
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+    color: $bright-orange-v1;
+    border-bottom: 1px solid $border-bottom;
+    width: 100%;
+    padding-bottom: 10px;
+    @media (max-width: 475px) {
+      border-bottom: none;
+    }
+  }
+
+  .sub-header-reject-popup {
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 10px;
+    color: $pastel-orange;
+  }
+  .remark-label-reject-popup {
+    padding-top: 10px;
+    padding-left: 10px;
+    @media (max-width:420px) {
+      margin-left: 20px;
+    }
+  }
+
+  .modal-buttons-reject-popup {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 20px;
+    width: 100%;
+    gap: 40px;
+    border-top: 1px solid $border-bottom;
+    @media (max-width: 475px) {
+      border-top: none;
+    }
+  }
+}
+
+.css-m6ai7c-MuiFormHelperText-root.Mui-error {
+  font-size: 10px;
+  width: 95%;
+  margin: 6px;
+}

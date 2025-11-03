@@ -1,0 +1,130 @@
+@import "@src/styles/StyleVariables.scss";
+
+
+.changepassword {
+  width: 213px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 4px;
+  padding-left: 8px;
+  cursor: pointer;
+  &:hover {
+    background-color: $primary-color-hover;
+  }
+}
+.delete-account-btn {
+  width: 213px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 4px;
+  padding-left: 8px;
+  cursor: pointer;
+  &:hover {
+    background-color: $primary-color-hover;
+  }
+}
+
+.dropdown-main-container {
+  .dropdown-container {
+    .myProfile {
+      font-size: 14px;
+      padding: 3px;
+    }
+  }
+  .all-details {
+    display: flex;
+    width: 213px;
+    height: 84px;
+    border-radius: 8px;
+    align-items: center;
+    gap: 10px;
+    background: $light-gray;
+    .profile-photo {
+      height: 60px;
+      width: 60px;
+      border-radius: 50%;
+      overflow: hidden;
+      margin-left: 6px;
+
+      img {
+        object-fit: cover;
+        height: 100%;
+        width: 100%;
+      }
+    }
+  }
+  .details {
+    display: flex;
+    flex-direction: column;
+    margin-left: 2px;
+
+    .name {
+      font-weight: 600;
+      font-size: 16px;
+      line-height: 24px;
+      letter-spacing: 0%;
+      color: $bright-orange-v1;
+      cursor: pointer;
+      display: flex;
+    }
+
+    .role {
+      font-weight: 400;
+      font-size: 12px;
+      line-height: 18px;
+      letter-spacing: 0%;
+    }
+
+    .email {
+      font-weight: 400;
+      font-size: 12px;
+      line-height: 18px;
+      letter-spacing: 0%;
+      cursor: pointer;
+    }
+  }
+
+  .preview-smartcard-option {
+    width: 96%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 4px;
+    padding-left: 8px;
+    height: 32px;
+    margin-top: 2px;
+    cursor: pointer;
+    &:hover {
+      border-radius: 4px;
+      background-color: $primary-color-hover;
+    }
+  }
+
+  .change-password,
+  .add-family-member,
+  .delete-account-btn {
+    width: 96%;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 4px;
+    padding-left: 8px;
+    cursor: pointer;
+    &:hover {
+      border-radius: 4px;
+      background-color: $primary-color-hover;
+    }
+  }
+  .change-password-as-parent {
+    @extend .change-password;
+    margin-top: 5px;
+  }
+  .logout-button {
+    @extend .delete-account-btn;
+  }
+}
